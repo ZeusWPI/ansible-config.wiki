@@ -9,7 +9,7 @@ include snippets/letsencrypt.conf;
 5. Uncomment the `ansible_letsencrypt` role
 6. Run ansible 
 7. Copy relevant parts from an already converted website (check Saruman for example)
-   The `include snippets/letsencrypt.conf;` should also be moved.
+   The `include snippets/letsencrypt.conf;` should also be moved to the https block.
 8. Change the domain in the `ssl_certificate` and `ssl_certificate_key` option
 9. Also uncomment `nginx_config` from `king.yml` (the playbook)
 10. Run Ansible again to fix the Nginx config
